@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-parallel-processing-toolkit",
+  "iv": "1zFJiVT0SN4Q-9g-",
+  "authTag": "mKwE2KTgokINX7l8Jmhsmg",
+  "ciphertext": "WSfEhTTnd2ZCRMAy3pJKz0JxvfvNRlhcWDTjFp2Hv7HeJM59NmjnJuk8Fy7yAAZCD1l5i834XUO1lSvKO1kmG0iMTy2HHQnWIfAEfhp9Yw-VJYG8soMsHUkuCB7QTaS2pKr0_qH_KDQkxXnJEcaYCkebdpwtn1vGT6o-AJtf0UQL1idT2kDa0X_mhAHuL2ueIwJ9MODXmAy-DFJF7i1fVAlqEKZ9twU-zAR-ewgEy4SBWm9zk-SP1539qVFMY5Z_v3Ron7Jr1Ugj70a-SjW6xYQGmxvjXn3IQXEEuLoYroltPZ9a3UWTSxxnJVWKY5XfVJA9TtIuV3mfw_NnvETEMs_76jZQC8iGzPU04plkRz7MFYZYyiOXc4KkWBs9GYimX9ypmidRUbxe9tm7CFW_X25wn4OaLv3unBQrPJrRkradHyxqC_kQ16RRRjqyyONftQ9rR7tVWBHKTz3nW2wCG3P1m0Cyb9MPnlpdIovU7iV95BD_WBdTfwUFP5o8Qbf0kRYYi8mAzODu8zAklEMxYGNUdSD1jPIlv5H16OFcS4b_o2_ihENcSVcdyPO7AKMpvIUQ9pjd2omNMUqJmIGgs7tlZxNU2Csuv__-Vy3NhzaCWKG3WW2fVEG3obWeZG5BPkpajAcMUoNfZK6rfBhSW9GbiILPyJ2QCwJd_vLbN6KcTfKe6t6d7w9_zrJUoWEKWiDgqmtkCf_zqVcYTVGMBcEBxLoTcA0dx0hzjx-MZcxNtbX7AegrqLJ-ovRna7oavoFGV-GHUQr4uFvF_ynlmC-1mw",
+  "encryptedAt": "2026-12-11T10:22:36.571Z"
+}
