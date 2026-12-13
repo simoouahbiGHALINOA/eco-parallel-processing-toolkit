@@ -60,13 +60,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🌿 🧭 🧩 💡 🧰 🥑 🦓 Parallel Processing Toolkit
+## 🌿 Parallel Processing Toolkit
 
-**About:** Parallel Processing Toolkit is an ECO-SYS project concept for Compute and acceleration, documented in a dedicated repository.
+**About 🧭:** Parallel Processing Toolkit is an ECO-SYS project concept for 🧩 Compute and acceleration, documented in a dedicated repository.
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-parallel-processing-toolkit/](https://simoouahbighalinoa.github.io/eco-parallel-processing-toolkit/)
+💡 **Website:** [https://simoouahbighalinoa.github.io/eco-parallel-processing-toolkit/](https://simoouahbighalinoa.github.io/eco-parallel-processing-toolkit/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥑
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦓 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
